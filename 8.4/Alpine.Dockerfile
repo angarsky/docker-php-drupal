@@ -1,5 +1,5 @@
 # https://docs.docker.com/docker-hub/repos/#pushing-a-docker-container-image-to-docker-hub
-FROM php:8.4.28-fpm-alpine
+FROM php:8.4.29-fpm-alpine
 
 # Libraries
 RUN apk add --no-cache \

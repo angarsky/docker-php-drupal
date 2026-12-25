@@ -1,5 +1,5 @@
 # https://docs.docker.com/docker-hub/repos/#pushing-a-docker-container-image-to-docker-hub
-FROM php:8.4.28-fpm
+FROM php:8.4.29-fpm
 
 # Libraries.
 RUN apt-get update \
